@@ -4188,7 +4188,9 @@
       "kosher or table salt",
       "baking powder",
       "black pepper",
-      "compound butter (cooking day)"
+      "compound butter (cooking day)",
+      "turkey backbone & neck (stock)",
+      "butter & flour (gravy)"
     ],
     "ingredients": [
       "1 whole turkey, 20–22 lb (e.g. Butterball; often pre-salted)",
@@ -4196,16 +4198,29 @@
       "2 tsp baking powder (not baking soda)",
       "1½–2 tsp black pepper",
       "Compound butter, for under the skin on cooking day (no specific recipe given in source chats)",
-      "Equipment: poultry shears; large board with juice groove; paper towels; glove; mixing bowl; rimmed sheet pan with wire rack; thermometer; foil; carving knife; optional gravy separator"
+      "Equipment: poultry shears; large board with juice groove; paper towels; glove; mixing bowl; rimmed sheet pan with wire rack; thermometer; foil; carving knife; optional gravy separator",
+      "For backbone stock & gravy (Serious Eats amounts, sized for a 12–14 lb bird, about 1 quart of gravy):",
+      "Reserved turkey backbone, neck, and giblets (liver set aside), roughly chopped",
+      "1 tablespoon vegetable oil",
+      "1 onion, 1 carrot, 1–2 celery stalks, roughly chopped (about ⅓ of the source's mirepoix)",
+      "4 thyme sprigs and 2 bay leaves",
+      "1½ quarts low-sodium chicken or turkey broth",
+      "3 tablespoons unsalted butter",
+      "4 tablespoons all-purpose flour",
+      "Strained, defatted pan drippings from the roast turkey",
+      "Salt and black pepper"
     ],
     "steps_summary": [
       "Prep the bird: remove packaging, hock lock, and giblets; pat thoroughly dry with paper towels.",
       "Spatchcock: place breast-side down and, starting from the tail end, cut along one side of the backbone about ¼ inch from the spine with short snips of poultry shears; repeat the other side, lifting the backbone as a handle. Save the backbone for stock.",
+      "Backbone stock (do it the day you spatchcock, up to 5 days ahead, or while the turkey roasts): brown the chopped backbone, neck, and giblets in the oil over high heat about 5 minutes, add onion, carrot, and celery and cook about 5 minutes more, then add broth, thyme, and bay. Bring to a boil, drop to a bare simmer 45–60 minutes, strain, and skim the fat.",
       "Flip breast-side up and press firmly on the breastbone until the bird flattens.",
       "Before brining, loosen the breast skin: work a flat finger under the skin to tent it away from the meat; do not force past the wishbone.",
       "Mix salt, baking powder, and black pepper; rub the dry brine all over. Refrigerate uncovered 12–48 hours (24 hours ideal).",
       "Cooking day: spread compound butter under the loosened breast skin. Roast on a wire rack set in a rimmed sheet pan at 425°F about 1 hour 45 minutes for a 20–22 lb bird, until breast reads 160–165°F and thigh 175–185°F.",
-      "Rest tented with foil, then carve."
+      "While the turkey rests, pour off the pan juices, skim the fat, and whisk the juices into the backbone stock.",
+      "Gravy: melt the butter, whisk in the flour and cook until golden brown, about 3 minutes. Whisk in the stock in a thin stream, bring to a boil, then simmer until reduced to about 1 quart, about 20 minutes. Season with salt and pepper. Gravy keeps up to 5 days in the fridge if made ahead.",
+      "Carve and serve with the gravy."
     ],
     "servings": "14 (20–22 lb bird)",
     "cooking_method": "Roasting",
@@ -4218,9 +4233,11 @@
       "make-ahead",
       "crowd-pleaser",
       "ChatGPT",
-      "turkey"
+      "turkey",
+      "gravy",
+      "stock & base"
     ],
-    "notes": "Combined from ChatGPT chats \"Cut turkey backbone tips\" (Nov 25, 2025), \"Spatchcock vs traditional turkey\", \"Turkey size for 14 adults\", and \"Utensils for spatchcock turkey\". Dry-brine amounts are for a ~20 lb Butterball-style pre-salted bird. No compound butter recipe was given. No photo. Total time assumes ~24 hr dry brine + ~1 hr 45 min roast (brine window 12–48 hrs)."
+    "notes": "Combined from ChatGPT chats \"Cut turkey backbone tips\" (Nov 25, 2025), \"Spatchcock vs traditional turkey\", \"Turkey size for 14 adults\", and \"Utensils for spatchcock turkey\". Dry-brine amounts are for a ~20 lb Butterball-style pre-salted bird. No compound butter recipe was given. No photo. Total time assumes ~24 hr dry brine + ~1 hr 45 min roast (brine window 12–48 hrs). Stock and gravy steps added Nov 15, 2026 from Serious Eats' Spatchcocked (Butterflied) Roast Turkey With Gravy by J. Kenji López-Alt (https://www.seriouseats.com/butterfiled-roast-turkey-with-gravy-recipe); the make-ahead and pan-drippings tips are from Serious Eats' The Best Turkey Gravy (https://www.seriouseats.com/the-best-turkey-gravy-recipe). The ChatGPT chats had no stock recipe; the library's separate ChatGPT Turkey Gravy uses a similar butter-flour roux. Those amounts are for a 12–14 lb bird and make about 1 quart of gravy. For a 20–22 lb bird feeding 14, Recipes suggests doubling the stock and gravy."
   },
   {
     "source_url": "https://chatgpt.com/",
