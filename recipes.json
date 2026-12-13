@@ -3477,7 +3477,7 @@
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/overnight-oats-chatgpt.jpg",
     "photo_url": null,
     "prep_time_min": 5,
     "cook_time_min": 0,
@@ -3537,13 +3537,14 @@
       "meal-prep",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Overnight oats\" (~Jul 21). Saved from Joe's ChatGPT chat; no external recipe page."
+    "notes": "Chat: \"Overnight oats\" (~Jul 21). Saved from Joe's ChatGPT chat; no external recipe page.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/pancake-batter-chatgpt.jpg",
     "photo_url": null,
     "prep_time_min": 10,
     "cook_time_min": 15,
@@ -3602,13 +3603,14 @@
       "weekend brunch",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Pancake Batter\" (~Jun 18). Saved from Joe's ChatGPT chat; no external recipe page."
+    "notes": "Chat: \"Pancake Batter\" (~Jun 18). Saved from Joe's ChatGPT chat; no external recipe page.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/iced-latte-chatgpt.jpg",
     "photo_url": null,
     "prep_time_min": 5,
     "cook_time_min": 2,
@@ -3659,13 +3661,14 @@
       "café drink",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Iced Latte\" (~Jul 23). Saved from Joe's ChatGPT chat; no external recipe page."
+    "notes": "Chat: \"Iced Latte\" (~Jul 23). Saved from Joe's ChatGPT chat; no external recipe page.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/quick-salmon-sauce-chatgpt.jpg",
     "photo_url": null,
     "prep_time_min": 5,
     "cook_time_min": 5,
@@ -3719,13 +3722,14 @@
       "lemon",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Quick Salmon Sauce\" (~Aug 10). Saved from Joe's ChatGPT chat; no external recipe page."
+    "notes": "Chat: \"Quick Salmon Sauce\" (~Aug 10). Saved from Joe's ChatGPT chat; no external recipe page.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/deviled-eggs-chatgpt.jpg",
     "photo_url": null,
     "prep_time_min": 15,
     "cook_time_min": 12,
@@ -3781,13 +3785,14 @@
       "under-30-min",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Deviled Eggs\" (~Mar 28). Saved from Joe's ChatGPT chat; no external recipe page. Upgrade ideas from the chat: relish, chives, smoked paprika, cayenne, bacon, or hot sauce."
+    "notes": "Chat: \"Deviled Eggs\" (~Mar 28). Saved from Joe's ChatGPT chat; no external recipe page. Upgrade ideas from the chat: relish, chives, smoked paprika, cayenne, bacon, or hot sauce.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/seafood-stock-chatgpt.jpg",
     "photo_url": null,
     "prep_time_min": 15,
     "cook_time_min": 45,
@@ -3850,13 +3855,14 @@
       "zero-waste",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Seafood Stock\" (~Dec 31, 2025). Saved from Joe's ChatGPT chat; no external recipe page. ChatGPT restaurant-style method; different from the Simply Recipes Shellfish Stock already in the library."
+    "notes": "Chat: \"Seafood Stock\" (~Dec 31, 2025). Saved from Joe's ChatGPT chat; no external recipe page. ChatGPT restaurant-style method; different from the Simply Recipes Shellfish Stock already in the library.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/classic-osso-buco-chatgpt.jpg",
     "photo_url": null,
     "prep_time_min": 30,
     "cook_time_min": 150,
@@ -3921,13 +3927,14 @@
       "veal",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Classic Osso Buco / Upscale Easter / Processing Veal Shank\" (~Mar 28). Saved from Joe's ChatGPT chat; no external recipe page. From Joe's Upscale Easter and Processing Veal Shank ChatGPT chats. Filed under Beef with other braises; protein is veal shank."
+    "notes": "Chat: \"Classic Osso Buco / Upscale Easter / Processing Veal Shank\" (~Mar 28). Saved from Joe's ChatGPT chat; no external recipe page. From Joe's Upscale Easter and Processing Veal Shank ChatGPT chats. Filed under Beef with other braises; protein is veal shank.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/old-fashioned-versions-chatgpt.jpg",
     "photo_url": null,
     "prep_time_min": 5,
     "cook_time_min": 0,
@@ -3986,13 +3993,14 @@
       "party",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Old Fashioned Versions\" (~Oct 3). Saved from Joe's ChatGPT chat; no external recipe page. One entry covering Classic, Maple, Black Walnut and related twists from the chat."
+    "notes": "Chat: \"Old Fashioned Versions\" (~Oct 3). Saved from Joe's ChatGPT chat; no external recipe page. One entry covering Classic, Maple, Black Walnut and related twists from the chat.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/gnocchi-fritti-chatgpt.jpg",
     "photo_url": null,
     "prep_time_min": 40,
     "cook_time_min": 20,
@@ -4048,13 +4056,14 @@
       "Christmas",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Elevated Christmas Appetizers / gnocchi fritti\" (~Dec 2025). Saved from Joe's ChatGPT chat; no external recipe page. Technique emphasis: ricer vs masher. YouTube refs: https://www.youtube.com/watch?v=cBrWH1nUkSc https://www.youtube.com/watch?v=YuxqdmzOG2c https://www.youtube.com/watch?v=THrKcGzGqy0 https://www.youtube.com/watch?v=INXWmj8nxHo"
+    "notes": "Chat: \"Elevated Christmas Appetizers / gnocchi fritti\" (~Dec 2025). Saved from Joe's ChatGPT chat; no external recipe page. Technique emphasis: ricer vs masher. YouTube refs: https://www.youtube.com/watch?v=cBrWH1nUkSc https://www.youtube.com/watch?v=YuxqdmzOG2c https://www.youtube.com/watch?v=THrKcGzGqy0 https://www.youtube.com/watch?v=INXWmj8nxHo",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/forming-pizza-dough-chatgpt.jpg",
     "photo_url": null,
     "prep_time_min": 10,
     "cook_time_min": 0,
@@ -4103,13 +4112,14 @@
       "bread",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Forming Pizza Dough\" (~Jul 4). Saved from Joe's ChatGPT chat; no external recipe page."
+    "notes": "Chat: \"Forming Pizza Dough\" (~Jul 4). Saved from Joe's ChatGPT chat; no external recipe page.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/baking-drumsticks-425-chatgpt.jpg",
     "photo_url": null,
     "prep_time_min": 10,
     "cook_time_min": 40,
@@ -4157,13 +4167,14 @@
       "crispy",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Baking Drumsticks at 425\" (~Mar 20, 2025). Saved from Joe's ChatGPT chat; no external recipe page."
+    "notes": "Chat: \"Baking Drumsticks at 425\" (~Mar 20, 2025). Saved from Joe's ChatGPT chat; no external recipe page.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/c/6925d477-c48c-832e-b213-e3091da922bc",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/spatchcocked-turkey-dry-brined-chatgpt.jpg",
     "photo_url": null,
     "prep_time_min": 45,
     "cook_time_min": 105,
@@ -4254,13 +4265,14 @@
       "gravy",
       "stock & base"
     ],
-    "notes": "Combined from ChatGPT chats \"Cut turkey backbone tips\" (Nov 25, 2025), \"Spatchcock vs traditional turkey\", \"Turkey size for 14 adults\", \"Utensils for spatchcock turkey\", and \"Turkey Stock Water Amount\" (Nov 17, 2026, https://chatgpt.com/c/6afcf94f-e058-83ea-b2c0-d1a9279e4c04), which supplied the compound butter (sized for an 18 lb bird) and backbone stock added Nov 17, 2026. Dry-brine amounts are for a ~20 lb Butterball-style pre-salted bird. No photo. Total time assumes ~24 hr dry brine + roast (brine window 12–48 hrs). Gravy roux and pan-drippings steps are from Serious Eats' Spatchcocked (Butterflied) Roast Turkey With Gravy by J. Kenji López-Alt (https://www.seriouseats.com/butterfiled-roast-turkey-with-gravy-recipe) and The Best Turkey Gravy (https://www.seriouseats.com/the-best-turkey-gravy-recipe); the library's separate ChatGPT Turkey Gravy uses a similar roux."
+    "notes": "Combined from ChatGPT chats \"Cut turkey backbone tips\" (Nov 25, 2025), \"Spatchcock vs traditional turkey\", \"Turkey size for 14 adults\", \"Utensils for spatchcock turkey\", and \"Turkey Stock Water Amount\" (Nov 17, 2026, https://chatgpt.com/c/6afcf94f-e058-83ea-b2c0-d1a9279e4c04), which supplied the compound butter (sized for an 18 lb bird) and backbone stock added Nov 17, 2026. Dry-brine amounts are for a ~20 lb Butterball-style pre-salted bird. No photo. Total time assumes ~24 hr dry brine + roast (brine window 12–48 hrs). Gravy roux and pan-drippings steps are from Serious Eats' Spatchcocked (Butterflied) Roast Turkey With Gravy by J. Kenji López-Alt (https://www.seriouseats.com/butterfiled-roast-turkey-with-gravy-recipe) and The Best Turkey Gravy (https://www.seriouseats.com/the-best-turkey-gravy-recipe); the library's separate ChatGPT Turkey Gravy uses a similar roux.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/turkey-wild-rice-soup-chatgpt.jpg",
     "photo_url": null,
     "rating": null,
     "times_made": 0,
@@ -4325,13 +4337,14 @@
       "ChatGPT",
       "turkey"
     ],
-    "notes": "Chat: \"Turkey & Wild Rice Soup\" (Nov 28 / Dec 21, 2025). Saved from Joe's ChatGPT chat; no external recipe page. Pairs with turkey stock / gravy / jus entries. No photo."
+    "notes": "Chat: \"Turkey & Wild Rice Soup\" (Nov 28 / Dec 21, 2025). Saved from Joe's ChatGPT chat; no external recipe page. Pairs with turkey stock / gravy / jus entries. No photo.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/turkey-gravy-chatgpt.jpg",
     "photo_url": null,
     "rating": null,
     "times_made": 0,
@@ -4383,13 +4396,14 @@
       "turkey",
       "gravy"
     ],
-    "notes": "Chat: turkey gravy notes alongside leftover turkey / soup chats (Nov–Dec 2025). Short stock & base pairing with turkey. No photo."
+    "notes": "Chat: turkey gravy notes alongside leftover turkey / soup chats (Nov–Dec 2025). Short stock & base pairing with turkey. No photo.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/turkey-jus-chatgpt.jpg",
     "photo_url": null,
     "rating": null,
     "times_made": 0,
@@ -4439,13 +4453,14 @@
       "ChatGPT",
       "turkey"
     ],
-    "notes": "Chat: turkey jus notes with Thanksgiving / leftover turkey chats (Nov–Dec 2025). Short stock & base pairing with turkey; thinner than the gravy entry. Detail was limited — do not over-specify. No photo."
+    "notes": "Chat: turkey jus notes with Thanksgiving / leftover turkey chats (Nov–Dec 2025). Short stock & base pairing with turkey; thinner than the gravy entry. Detail was limited — do not over-specify. No photo.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/french-toast-casserole-chatgpt.jpg",
     "photo_url": null,
     "rating": null,
     "times_made": 0,
@@ -4517,13 +4532,14 @@
       "overnight",
       "ChatGPT"
     ],
-    "notes": "Chat: \"French Toast Casserole\" (Nov 7–8, 2025). Kid Overnight French Toast Bake notes merged into the same entry (toddler ratios: 14–16 oz bread, 6 eggs, 2 cups milk, ½ cup cream, maple). Total time assumes overnight soak. No photo."
+    "notes": "Chat: \"French Toast Casserole\" (Nov 7–8, 2025). Kid Overnight French Toast Bake notes merged into the same entry (toddler ratios: 14–16 oz bread, 6 eggs, 2 cups milk, ½ cup cream, maple). Total time assumes overnight soak. No photo.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/mini-tiramisu-cups-chatgpt.jpg",
     "photo_url": null,
     "rating": null,
     "times_made": 0,
@@ -4582,13 +4598,14 @@
       "party",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Dessert Ideas\" (Jul 21, 2025). Salted caramel pots de crème and chocolate bark in that chat were incomplete — skipped (not invented). No photo. Total time includes chill."
+    "notes": "Chat: \"Dessert Ideas\" (Jul 21, 2025). Salted caramel pots de crème and chocolate bark in that chat were incomplete — skipped (not invented). No photo. Total time includes chill.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/red-lentil-coconut-curry-chatgpt.jpg",
     "photo_url": null,
     "rating": null,
     "times_made": 0,
@@ -4655,13 +4672,14 @@
       "one-pot",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Meal Prep\" (Jan 4, 2026). Saved from Joe's ChatGPT chat; no external recipe page. No photo."
+    "notes": "Chat: \"Meal Prep\" (Jan 4, 2026). Saved from Joe's ChatGPT chat; no external recipe page. No photo.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/hot-sauce-fresh-fermented-chatgpt.jpg",
     "photo_url": null,
     "rating": null,
     "times_made": 0,
@@ -4715,13 +4733,14 @@
       "ferment",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Hot Sauce\" fresh & fermented (Jan 9 / Feb 21, 2026). Fresh ratios given (2 cups peppers, ¾ cup vinegar, salt, garlic); fermented is brine method — exact brine % not specified in source notes, so not invented. Filed as sauces. No photo. Fresh total time is active time; ferment days are extra."
+    "notes": "Chat: \"Hot Sauce\" fresh & fermented (Jan 9 / Feb 21, 2026). Fresh ratios given (2 cups peppers, ¾ cup vinegar, salt, garlic); fermented is brine method — exact brine % not specified in source notes, so not invented. Filed as sauces. No photo. Fresh total time is active time; ferment days are extra.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/pan-seared-ribeye-chatgpt.jpg",
     "photo_url": null,
     "rating": null,
     "times_made": 0,
@@ -4772,13 +4791,14 @@
       "dry brine",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Pan-Seared Ribeye\" (Aug 15, 2026). Dry brine + steel pan method; specific target temps were referenced in chat but not copied into the library brief — use a thermometer and your preferred doneness rather than invented numbers. Total time assumes dry-brine window. No photo."
+    "notes": "Chat: \"Pan-Seared Ribeye\" (Aug 15, 2026). Dry brine + steel pan method; specific target temps were referenced in chat but not copied into the library brief — use a thermometer and your preferred doneness rather than invented numbers. Total time assumes dry-brine window. No photo.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/crispy-skin-salmon-chatgpt.jpg",
     "photo_url": null,
     "rating": null,
     "times_made": 0,
@@ -4830,13 +4850,14 @@
       "sauces",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Crispy-Skin Salmon\" (Mar 8, 2026) with a 2-minute pan sauce. Distinct from the library's Quick Salmon Sauce (Lemon-Dijon Butter). Sauce pantry details were sparse in the brief — keep the sauce flexible rather than inventing a fixed formula. No photo."
+    "notes": "Chat: \"Crispy-Skin Salmon\" (Mar 8, 2026) with a 2-minute pan sauce. Distinct from the library's Quick Salmon Sauce (Lemon-Dijon Butter). Sauce pantry details were sparse in the brief — keep the sauce flexible rather than inventing a fixed formula. No photo.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/caramelized-onions-chatgpt.jpg",
     "photo_url": null,
     "rating": null,
     "times_made": 0,
@@ -4886,13 +4907,14 @@
       "vegan-option",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Caramelized Onions\" (Mar 1, 2026). Crispy broccoli was mentioned in related chat notes but lacked enough detail for a separate entry — skipped rather than inventing. No photo."
+    "notes": "Chat: \"Caramelized Onions\" (Mar 1, 2026). Crispy broccoli was mentioned in related chat notes but lacked enough detail for a separate entry — skipped rather than inventing. No photo.",
+    "photo_ai_generated": true
   },
   {
     "source_url": "https://chatgpt.com/",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/whipped-ricotta-chatgpt.jpg",
     "photo_url": null,
     "rating": null,
     "times_made": 0,
@@ -4941,7 +4963,8 @@
       "party",
       "ChatGPT"
     ],
-    "notes": "Chat: \"Whipped Ricotta\" (Dec 25, 2025). Pairs with Gnocchi Fritti (Elevated Christmas Appetizers) in this library. No photo."
+    "notes": "Chat: \"Whipped Ricotta\" (Dec 25, 2025). Pairs with Gnocchi Fritti (Elevated Christmas Appetizers) in this library. No photo.",
+    "photo_ai_generated": true
   },
   {
     "rating": null,
@@ -5106,7 +5129,7 @@
     "source_url": "https://chatgpt.com/c/6b1ee7eb-bfcc-83ea-92d6-91527e90bb91",
     "source_name": "ChatGPT",
     "creator": "ChatGPT (Joe Kontak's chat)",
-    "photo_local": null,
+    "photo_local": "photos/italian-beef-sliders-chatgpt.jpg",
     "photo_url": null,
     "prep_time_min": 60,
     "cook_time_min": 180,
@@ -5191,6 +5214,7 @@
       "party",
       "game day"
     ],
-    "notes": "From Joe's ChatGPT chat \"Italian Beef Sliders\" (Dec 13, 2026). This is the revised version: thin-sliced top round instead of the original shredded braised chuck, red wine and garlic-Parmesan butter topping dropped, and the final revised catch-pan jus with pepperoncini brine and whole pepperoncini. The chat gave no amounts for the beef rub. Total time not set because it includes an overnight chill (active roast about 2–3 hours). Slicer picks from the chat: FOHERE 200W, VEVOR 7.5\" 200W, or Cuisinart Kitchen Pro 7.5\". No photo."
+    "notes": "From Joe's ChatGPT chat \"Italian Beef Sliders\" (Dec 13, 2026). This is the revised version: thin-sliced top round instead of the original shredded braised chuck, red wine and garlic-Parmesan butter topping dropped, and the final revised catch-pan jus with pepperoncini brine and whole pepperoncini. The chat gave no amounts for the beef rub. Total time not set because it includes an overnight chill (active roast about 2–3 hours). Slicer picks from the chat: FOHERE 200W, VEVOR 7.5\" 200W, or Cuisinart Kitchen Pro 7.5\". No photo.",
+    "photo_ai_generated": true
   }
 ]

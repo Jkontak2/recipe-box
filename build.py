@@ -117,6 +117,8 @@ ol.steps li::before{content:counter(s);position:absolute;left:0;top:-1px;width:2
 .pill-row{display:flex;flex-wrap:wrap;gap:6px}
 .src{font-size:12.5px;color:var(--muted);margin-top:18px;overflow-wrap:anywhere}
 .unavail{background:#fdeeee;border:1px solid #f2c9c9;color:#8a2a2a;border-radius:12px;padding:10px 12px;font-size:14px}
+.ph .aigen,.d-hero .aigen{position:absolute;right:6px;bottom:6px;background:rgba(20,14,10,.62);color:#fff;font-size:10px;font-weight:600;letter-spacing:.02em;border-radius:999px;padding:2px 7px;pointer-events:none}
+.d-hero .aigen{bottom:36px}
 .ph .cust{position:absolute;top:8px;right:8px;background:rgba(255,255,255,.94);color:#2f6b3a;font-size:11px;font-weight:700;border-radius:999px;padding:3px 8px;box-shadow:0 1px 3px rgba(0,0,0,.16)}
 ul.adjust{margin:0;background:#eef6ef;border:1px solid #cfe5d2;border-radius:14px;padding:12px 14px 12px 32px;font-size:15px}
 ul.adjust li{margin:0 0 8px;padding:0}
@@ -187,6 +189,7 @@ function photo(r, cls){
   if(r.photo_local) return '<img src="'+esc(r.photo_local)+'" alt="'+esc(r.name)+'" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement(\'div\'),{className:\'noimg\',textContent:\''+esc(initials(r.name))+'\'}))">';
   return '<div class="noimg">'+esc(initials(r.name))+'<small>No photo</small></div>';
 }
+function aiBadge(r){ return (r.photo_ai_generated && r.photo_local) ? '<span class="aigen">AI-generated image</span>' : ''; }
 function pickTags(r){
   const t=(r.tags||[]); const hot=t.filter(x=>HOT.has(x)); const rest=t.filter(x=>!HOT.has(x));
   return hot.concat(rest).slice(0,2);
@@ -195,7 +198,7 @@ function card(r){
   const t=fmt(r.total_time_min);
   const custom = libCustom(r).length;
   return '<button class="card" data-id="'+esc(r.id)+'" aria-label="'+esc(r.name)+(custom?" (has customizations)":"")+'">'+
-    '<div class="ph">'+photo(r)+(t?'<span class="time">⏱ '+esc(t)+'</span>':'')+(custom?'<span class="cust">Custom</span>':'')+'</div>'+
+    '<div class="ph">'+photo(r)+(t?'<span class="time">⏱ '+esc(t)+'</span>':'')+(custom?'<span class="cust">Custom</span>':'')+aiBadge(r)+'</div>'+
     '<div class="cb"><h3>'+esc(r.name)+'</h3><div class="by">by '+esc(r.creator)+'</div>'+
     '<div class="tags">'+pickTags(r).map(x=>'<span class="tag'+(HOT.has(x)?' hot':'')+'">'+esc(x)+'</span>').join("")+'</div></div></button>';
 }
@@ -257,7 +260,7 @@ function detail(r){
     '<p class="hint" id="scratch-status">Stays on this device until you share it with Recipes.</p>'+
     '<textarea id="scratch" placeholder="Jot a swap, timing tweak, or reminder…" autocomplete="off" spellcheck="true"></textarea></div></div>';
   return '<button class="back" id="back" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>'+
-  '<div class="d-hero">'+photo(r)+'</div>'+
+  '<div class="d-hero">'+photo(r)+aiBadge(r)+'</div>'+
   '<div class="d-body">'+
     '<h1>'+esc(r.name)+'</h1>'+
     '<div class="credit">Recipe by <b>'+esc(r.creator)+'</b> · '+esc(r.source_name)+'</div>'+
