@@ -795,7 +795,8 @@
       "pie",
       "baking",
       "make-ahead",
-      "vegetarian"
+      "vegetarian",
+      "holiday"
     ],
     "notes": "Recipe calls for cooked, mashed fresh pie pumpkin.",
     "rating": null,
@@ -3600,7 +3601,7 @@
       "under-30-min",
       "vegetarian",
       "kid-friendly",
-      "weekend brunch",
+      "brunch",
       "ChatGPT"
     ],
     "notes": "Chat: \"Pancake Batter\" (~Jun 18). Saved from Joe's ChatGPT chat; no external recipe page.",
@@ -3625,7 +3626,7 @@
     "customizations": null,
     "date_added": "2026-10-05",
     "main_protein": null,
-    "cuisine": "Café / Coffeehouse",
+    "cuisine": "American",
     "id": "iced-latte-chatgpt",
     "name": "Iced Latte",
     "description": "A café-style iced latte: cold milk and ice in a glass, espresso poured last so it streaks through, with optional syrup for sweetness.",
@@ -3807,7 +3808,7 @@
     "customizations": null,
     "date_added": "2026-10-05",
     "main_protein": "Shellfish shells / fish bones",
-    "cuisine": "American / Restaurant",
+    "cuisine": "American",
     "id": "seafood-stock-chatgpt",
     "name": "Seafood Stock (Restaurant-Style)",
     "description": "Restaurant-style seafood stock from shrimp, lobster or crab shells (or white-fish bones), simmered with aromatics in 6–8 cups water and optional white wine.",
@@ -3949,7 +3950,7 @@
     "customizations": null,
     "date_added": "2026-10-05",
     "main_protein": null,
-    "cuisine": "American / Cocktail",
+    "cuisine": "American",
     "id": "old-fashioned-versions-chatgpt",
     "name": "Old Fashioned Versions",
     "description": "Cocktail specs for a classic Old Fashioned plus maple, black walnut and other easy variations — one entry covering the family of drinks.",
@@ -4078,7 +4079,7 @@
     "customizations": null,
     "date_added": "2026-10-05",
     "main_protein": null,
-    "cuisine": "Italian / Pizza",
+    "cuisine": "Italian",
     "id": "forming-pizza-dough-chatgpt",
     "name": "Forming Pizza Dough",
     "description": "How to shape risen pizza dough into a pizza — stretch by hand from the center out, keep a rim, and transfer to peel or pan.",
@@ -4263,7 +4264,8 @@
       "ChatGPT",
       "turkey",
       "gravy",
-      "stock & base"
+      "stock & base",
+      "holiday"
     ],
     "notes": "Combined from ChatGPT chats \"Cut turkey backbone tips\" (Nov 25, 2025), \"Spatchcock vs traditional turkey\", \"Turkey size for 14 adults\", \"Utensils for spatchcock turkey\", and \"Turkey Stock Water Amount\" (Nov 17, 2026, https://chatgpt.com/c/6afcf94f-e058-83ea-b2c0-d1a9279e4c04), which supplied the compound butter (sized for an 18 lb bird) and backbone stock added Nov 17, 2026. Dry-brine amounts are for a ~20 lb Butterball-style pre-salted bird. No photo. Total time assumes ~24 hr dry brine + roast (brine window 12–48 hrs). Gravy roux and pan-drippings steps are from Serious Eats' Spatchcocked (Butterflied) Roast Turkey With Gravy by J. Kenji López-Alt (https://www.seriouseats.com/butterfiled-roast-turkey-with-gravy-recipe) and The Best Turkey Gravy (https://www.seriouseats.com/the-best-turkey-gravy-recipe); the library's separate ChatGPT Turkey Gravy uses a similar roux.",
     "photo_ai_generated": true
@@ -4335,7 +4337,8 @@
       "Thanksgiving",
       "make-ahead",
       "ChatGPT",
-      "turkey"
+      "turkey",
+      "holiday"
     ],
     "notes": "Chat: \"Turkey & Wild Rice Soup\" (Nov 28 / Dec 21, 2025). Saved from Joe's ChatGPT chat; no external recipe page. Pairs with turkey stock / gravy / jus entries. No photo.",
     "photo_ai_generated": true
@@ -4394,7 +4397,8 @@
       "under-30-min",
       "ChatGPT",
       "turkey",
-      "gravy"
+      "gravy",
+      "holiday"
     ],
     "notes": "Chat: turkey gravy notes alongside leftover turkey / soup chats (Nov–Dec 2025). Short stock & base pairing with turkey. No photo.",
     "photo_ai_generated": true
@@ -4451,7 +4455,8 @@
       "Thanksgiving",
       "under-30-min",
       "ChatGPT",
-      "turkey"
+      "turkey",
+      "holiday"
     ],
     "notes": "Chat: turkey jus notes with Thanksgiving / leftover turkey chats (Nov–Dec 2025). Short stock & base pairing with turkey; thinner than the gravy entry. Detail was limited — do not over-specify. No photo.",
     "photo_ai_generated": true
@@ -4618,7 +4623,7 @@
     "name": "Red Lentil Coconut Curry",
     "description": "A quick red-lentil curry with onion, garlic, ginger, tomato paste, curry powder, tomatoes, and coconut milk — simmered about 20 minutes; finished with lime and cilantro.",
     "meal_type": "Dinner/Mains",
-    "cuisine": "Indian-inspired",
+    "cuisine": "Indian",
     "main_protein": null,
     "key_ingredients": [
       "red lentils",
@@ -4974,7 +4979,7 @@
     "make_again": null,
     "customizations": null,
     "date_added": "2026-10-31",
-    "meal_type": "Dinner",
+    "meal_type": "Soups & Stews",
     "cuisine": "Cajun & Creole",
     "main_protein": "Chicken & andouille sausage",
     "difficulty": "Intermediate",
@@ -5052,7 +5057,7 @@
     "make_again": null,
     "customizations": null,
     "date_added": "2026-10-31",
-    "meal_type": "Dinner",
+    "meal_type": "Soups & Stews",
     "cuisine": "Cajun & Creole",
     "main_protein": "Chicken & andouille sausage",
     "difficulty": "Intermediate",
@@ -5112,7 +5117,7 @@
     "cook_time_min": 120,
     "total_time_min": null,
     "servings": "about 6 quarts",
-    "occasion": "Party / Crowd",
+    "occasion": "Party/Holiday",
     "tags": [
       "gumbo",
       "from-scratch",
@@ -5197,7 +5202,7 @@
     ],
     "servings": "48 sliders (about 22 adults, ~2 oz beef each)",
     "cooking_method": "Roasting",
-    "occasion": "Party / Crowd",
+    "occasion": "Party/Holiday",
     "categories": [
       "Beef",
       "Weekend Cooking",
@@ -5205,8 +5210,7 @@
     ],
     "tags": [
       "ChatGPT",
-      "beef",
-      "sandwiches",
+      "sandwich",
       "sliders",
       "Chicago",
       "make-ahead",
